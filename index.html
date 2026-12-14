@@ -1,5 +1,13 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Shivani &amp; Prateek</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shivani &amp; Prateek · Wedding Invitation</title>
+<meta name="description" content="You are warmly invited to the wedding of Shivani &amp; Prateek on 31 January 2027.">
+<meta property="og:title" content="Shivani &amp; Prateek · Wedding Invitation">
+<meta property="og:description" content="You are warmly invited to celebrate with us. 31 January 2027.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7e6e2">
+</head><body style="margin:0">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <style>
 /* Layout concept: one continuous ivory-and-blush paper page; a velvet book opens onto it, roses and marigolds frame the screen edges. Single committed look (no dark mode). */
@@ -379,11 +387,11 @@ a.mapcard svg{display:block;width:100%;height:auto}
     <div class="bgp" aria-hidden="true"><img data-a="bgp" alt=""></div>
     <img class="med" data-a="ganesh" alt="Ganesh ji">
     <div class="together rv" data-t="together"></div>
-    <div class="nm" id="nmG" aria-label="Prateek Verma"></div>
-    <div class="par rv" id="parG"></div>
-    <div class="amp rv">&amp;</div>
     <div class="nm" id="nmB" aria-label="Shivani Verma"></div>
     <div class="par rv" id="parB"></div>
+    <div class="amp rv">&amp;</div>
+    <div class="nm" id="nmG" aria-label="Prateek Verma"></div>
+    <div class="par rv" id="parG"></div>
     <div class="invl rv" data-t="invite"></div>
     <div class="down rv" aria-hidden="true"><svg viewBox="0 0 26 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6l8 8 8-8"/><path d="M5 18l8 8 8-8"/></svg></div>
   </section>
@@ -521,7 +529,7 @@ a.mapcard svg{display:block;width:100%;height:auto}
       <label class="fld" for="rName"><span>Your name</span><input id="rName" type="text" autocomplete="name" placeholder="Your full name"></label>
       <div class="fld"><span>Will you join us?</span>
         <div class="seg" id="rAtt"><button type="button" data-v="yes" aria-pressed="true">Yes, with joy</button><button type="button" data-v="no" aria-pressed="false">Sorry, can't make it</button></div></div>
-      <label class="fld" for="rMsg"><span>Your blessings and wishes</span><textarea id="rMsg" rows="3" placeholder="Write a warm wish for Prateek and Shivani"></textarea></label>
+      <label class="fld" for="rMsg"><span>Your blessings and wishes</span><textarea id="rMsg" rows="3" placeholder="Write a warm wish for Shivani and Prateek"></textarea></label>
       <div class="fld"><span>Send your reply on WhatsApp to</span><div class="wlist" id="rSend"></div></div>
     </form>
   </section>
@@ -637,7 +645,7 @@ var S = {
     gal_e: 'Our Story', gal: "Couple's Gallery", gal_s: 'Two journeys, one beautiful beginning', bride: 'The Bride', groom: 'The Groom',
     rec_e: 'With your blessings', rec: 'Grand Reception', rec_p: 'Baraat arrival, the sacred pheras and our grand reception, all in one beautiful evening.',
     loc_e: 'Find us here', loc: 'The Venues', venue_name: 'Windsor Hall, Adj. Sohi Banquet', tapmaps: 'Tap to open in Google Maps', dir: 'Get directions', copy: 'Copy address', copied: 'Address copied',
-    cant: 'आपके आशीर्वाद से ही हमारी ख़ुशियाँ पूरी होंगी', cant2: 'Two hearts, two families, one beautiful beginning. Come, bless us with your presence.', withlove: "With love, The Verma's", fin: 'Prateek & Shivani · 31.01.2027', cal_t: "Prateek & Shivani's Wedding"
+    cant: 'आपके आशीर्वाद से ही हमारी ख़ुशियाँ पूरी होंगी', cant2: 'Two hearts, two families, one beautiful beginning. Come, bless us with your presence.', withlove: "With love, The Verma's", fin: 'Shivani & Prateek · 31.01.2027', cal_t: "Shivani & Prateek's Wedding"
   }
 };
 var L = 'en';
@@ -672,7 +680,7 @@ function applyLang() {
   html.lang = L === 'hi' ? 'hi' : 'en';
   $$('[data-t]').forEach(function (el) { el.textContent = T(el.getAttribute('data-t')); });
   var hint = $('#hint p'); if (hint && $('#hint').classList.contains('ready')) hint.textContent = T('tap');
-  $('#covNames').textContent = NM('gs') + (L === 'hi' ? ' व ' : ' & ') + NM('bs');
+  $('#covNames').textContent = NM('bs') + (L === 'hi' ? ' व ' : ' & ') + NM('gs');
   $('#nmG').setAttribute('aria-label', NM('g')); $('#nmB').setAttribute('aria-label', NM('b'));
   if (firstShown) { $('#nmG').textContent = NM('g'); $('#nmB').textContent = NM('b'); }
   $('#parG').innerHTML = T('son').replace('{a}', NM('gf')).replace('{b}', NM('gm'));
@@ -680,11 +688,11 @@ function applyLang() {
   $('#dWd').textContent = T('sun');
   $('#dMy').textContent = T('jan') + ' 2027';
   $('#dVn').innerHTML = CFG.venue + '<br>Baraat &amp; Reception · 7:00 PM';
-  $('#fam').innerHTML = NM('gf') + ' & ' + NM('gm') + '<br>' + NM('bf') + ' & ' + NM('bm');
+  $('#fam').innerHTML = NM('bf') + ' & ' + NM('bm') + '<br>' + NM('gf') + ' & ' + NM('gm');
   $('#fin').textContent = T('fin');
   $$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-l') === L ? 'true' : 'false'); });
   renderCD(true); renderCards(); renderGallery();
-  $('#calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(T('cal_t')) + '&dates=' + CFG.calStart + '/' + CFG.calEnd + '&location=' + encodeURIComponent(CFG.venue) + '&details=' + encodeURIComponent(NM('gs') + ' & ' + NM('bs') + ' · ' + pick(FN[FN.length - 1].n));
+  $('#calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(T('cal_t')) + '&dates=' + CFG.calStart + '/' + CFG.calEnd + '&location=' + encodeURIComponent(CFG.venue) + '&details=' + encodeURIComponent(NM('bs') + ' & ' + NM('gs') + ' · ' + pick(FN[FN.length - 1].n));
   setTimeout(drawTree, 60);
 }
 
@@ -809,7 +817,7 @@ function renderGallery() {
   }
   $$('.ph', tree).forEach(function (d, i) {
     var g = GAL[i];
-    $('.tg', d).textContent = g.w === 'c' ? NM('gs') + ' & ' + NM('bs') : g.w === 'b' ? NM('bs') + ' · ' + T('bride') : NM('gs') + ' · ' + T('groom');
+    $('.tg', d).textContent = g.w === 'c' ? NM('bs') + ' & ' + NM('gs') : g.w === 'b' ? NM('bs') + ' · ' + T('bride') : NM('gs') + ' · ' + T('groom');
     $('.cp', d).textContent = pick(g.c);
     $('img', d).alt = pick(g.c);
   });
@@ -1023,13 +1031,13 @@ var ov = $('#open'), ready = false, opened = false;
 function startFirst() {
   firstShown = true; $('#s1').classList.add('go');
   var g = $('#nmG'), b = $('#nmB');
-  var n1 = typeInto(g, NM('g'), 500);
+  var n1 = typeInto(b, NM('b'), 500);
   var tg = 500 + n1 * 72 + 500;
   var t2 = tg + 200;
-  var n2 = typeInto(b, NM('b'), t2);
+  var n2 = typeInto(g, NM('g'), t2);
   var tb = t2 + n2 * 72 + 500;
   var set = function (sel, d) { var el = $(sel); el.style.setProperty('--d', d + 'ms'); el.classList.add('in'); };
-  set('.together', 200); set('#parG', tg); set('.amp', tg + 100); set('#parB', tb); set('.invl', tb + 400); set('.down', tb + 900);
+  set('.together', 200); set('#parB', tg); set('.amp', tg + 100); set('#parG', tb); set('.invl', tb + 400); set('.down', tb + 900);
 }
 function openBook() {
   if (opened || !ready) return; opened = true;
@@ -1081,7 +1089,7 @@ function setupRSVP() {
   var WA = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100-.6.800-.8 1-.3.200-.6.100a6.700 6.700 0 01-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.300 3 3 0 00-.9 2.200 5.200 5.200 0 001.100 2.800 11.900 11.900 0 004.600 4c1.700.7 2.400.8 3.200.7a2.700 2.700 0 001.800-1.300 2.200 2.200 0 00.2-1.300c-.1-.1-.2-.2-.5-.3z"/></svg>';
   function msg() {
     var name = $('#rName').value.trim(), wish = $('#rMsg').value.trim();
-    var l = ['*RSVP · ' + NM('gs') + ' & ' + NM('bs') + "'s Wedding*", 'Name: ' + name, att ? 'Attending: Yes, with joy' : "Attending: Sorry, can't make it"];
+    var l = ['*RSVP · ' + NM('bs') + ' & ' + NM('gs') + "'s Wedding*", 'Name: ' + name, att ? 'Attending: Yes, with joy' : "Attending: Sorry, can't make it"];
     if (wish) { l.push('', 'Wishes: ' + wish); }
     return l.join('\n');
   }
